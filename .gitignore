@@ -1,0 +1,6 @@
+impl/
+*.fs
+*.vcd
+*.vvp
+*.gprj.user
+demo.gif
